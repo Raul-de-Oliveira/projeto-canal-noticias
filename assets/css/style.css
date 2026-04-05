@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  
+}
+
+body {
+    background-color: rgb(212, 212, 212);
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(57, 76, 184);
+}
+
+.menu .logo {
+    display: flex;
+    align-items: center;
+}
+
+.menu .logo h1 {
+    font-family: 'Bungee';
+    color: aliceblue;
+}
+
+.menu .logo img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Desktop: lista visível normalmente */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+}
+.nav-links li a:hover{
+    color: rgb(228, 83, 83);
+   border-bottom: 1px solid rgb(228, 83, 83);
+}
+
+/* Botão hambúrguer escondido no desktop */
+#menu-toggle {
+    display: none;
+   
+}
+
+/* Mobile */
+@media (max-width: 1024px) {
+    #menu-toggle {
+        display: block;
+        font-size: 28px;
+         background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+   
+    cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+       flex-direction: column;
+       align-items: center;
+        position: absolute;
+        border: 2px solid rgb(255, 255, 255);
+        top: 65px;
+        left: 10;
+        right: 0;
+        background-color: rgb(9, 35, 107);
+        padding: 30px;
+        gap: 25px;
+    }
+   
+
+
+
+    .nav-links.open {
+        display: flex;
+    }
+}
